@@ -77,3 +77,11 @@ This project implements a sophisticated Math Agent using Langflow. The agent is 
 
 5.  **Interact with the Agent:**
     Use the chat interface in Langflow to ask the Math Agent your math-related questions.
+
+## Math Agent
+
+Git Link for the Math Agent Frontend
+    ```
+    https://github.com/NandeeshaHK/quant-talk
+    ```
+    
